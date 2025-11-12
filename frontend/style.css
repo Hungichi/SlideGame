@@ -1,0 +1,65 @@
+body {
+    font-family: "Poppins", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #a8edea, #fed6e3);
+    margin: 0;
+  }
+  
+  h1 {
+    margin-bottom: 20px;
+    color: #333;
+  }
+  
+  #board {
+    display: grid;
+    grid-template-columns: repeat(4, 80px);
+    grid-gap: 10px;
+  }
+  
+  .tile {
+    width: 80px;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+    transition: all 0.25s ease;
+  }
+  
+  .tile.empty {
+    background: transparent;
+    border: 2px dashed #ccc;
+  }
+  
+  .tile:not(.empty):hover {
+    transform: scale(1.05);
+  }
+  
+  .tile[data-value="1"] { background-color: #FFADAD; }
+  .tile[data-value="2"] { background-color: #FFD6A5; }
+  .tile[data-value="3"] { background-color: #FDFFB6; color: #333; }
+  .tile[data-value="4"] { background-color: #CAFFBF; color: #333; }
+  .tile[data-value="5"] { background-color: #9BF6FF; color: #333; }
+  .tile[data-value="6"] { background-color: #A0C4FF; }
+  .tile[data-value="7"] { background-color: #BDB2FF; }
+  .tile[data-value="8"] { background-color: #FFC6FF; color: #333; }
+  .tile[data-value="9"] { background-color: #FFB5A7; }
+  .tile[data-value="10"] { background-color: #B5E48C; color: #333; }
+  .tile[data-value="11"] { background-color: #76C893; }
+  .tile[data-value="12"] { background-color: #168AAD; }
+  .tile[data-value="13"] { background-color: #1A759F; }
+  .tile[data-value="14"] { background-color: #34A0A4; }
+  .tile[data-value="15"] { background-color: #184E77; }
+  
+  #info {
+    margin-top: 15px;
+    color: #333;
+  }
+  
